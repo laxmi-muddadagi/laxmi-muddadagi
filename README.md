@@ -3,7 +3,7 @@
 <br>
 
 <p align="center">
-  <img src=https://github.com/laxmi-muddadagi/laxmi-muddadagi/blob/main/VideoProject1-ezgif.com-video-to-gif-converter.gif width="600"/>
+  <img src=https://github.com/laxmi-muddadagi/laxmi-muddadagi/blob/main/ezgif-47e1b625f81df375.gif width="600"/>
 </p>
 
 <br>
